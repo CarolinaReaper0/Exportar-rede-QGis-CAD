@@ -1,0 +1,18 @@
+[general]
+name=Exportar para DXF SAA
+qgisMinimumVersion=3.16
+description=Trata atributos de redes de abastecimento de água e exporta para DXF (AutoCAD) com layers CAD criadas automaticamente.
+version=1.0.0
+author=SAA Tools
+email=suporte@example.com
+about=Automatiza o tratamento de atributos (tipo, diâmetro e material) por meio de regras configuráveis, define o nome, a cor, a espessura e o tipo de linha das layers CAD e exporta camadas lineares para DXF (AutoCAD 2018 ou superior) usando a biblioteca ezdxf. Inclui pré-visualização das layers, log e relatório final. A arquitetura baseada em perfis permite adaptar o plugin para redes de esgoto sem alterar o código.
+tracker=https://example.com/exportar_dxf_saa/issues
+repository=https://example.com/exportar_dxf_saa
+homepage=https://example.com/exportar_dxf_saa
+tags=dxf, autocad, cad, saneamento, agua, abastecimento, export
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
+hasProcessingProvider=no
+changelog=1.0.0 - Primeira versão.

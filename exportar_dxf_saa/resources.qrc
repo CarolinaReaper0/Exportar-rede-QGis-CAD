@@ -1,0 +1,5 @@
+<RCC>
+  <qresource prefix="/plugins/exportar_dxf_saa">
+    <file>icon.png</file>
+  </qresource>
+</RCC>
