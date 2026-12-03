@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+exportar_dxf_saa/ext_libs/
+*.zip
